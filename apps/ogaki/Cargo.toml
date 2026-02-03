@@ -15,7 +15,7 @@ semver = { version = "1.0", default-features = false, features = [ "std" ] }
 flate2 = { version = "1.0", features = ["zlib"], default-features = false }
 tar = { version = "0.4", default-features = false }
 which = { version = "4.2", default-features = false }
-bytes = { version = "1.0", default-features = false }
+bytes = { version = "1.11", default-features = false }
 clap = { version = "4.3.23", features = ["derive"] }
 reqwest = { workspace = true, features = ["json", "rustls-tls"] }
 nix = { version = "0.25" }
